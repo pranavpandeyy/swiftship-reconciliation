@@ -1,0 +1,69 @@
+order_id,customer_name,customer_tier,carrier,order_value,contracted_rate,currency,order_date,promised_date,order_status
+ORD-1001,Apex Industrial Supply,Enterprise,VTX,14800.00,640.00,USD,19/12/2026,12-26-2026,Delivered
+ORD-1002,Northstar Retail Group,Enterprise,vortex_freight,"$12,200.00",580.00,USD,12-18-2026,"Dec 25, 2026",Delivered
+ORD-1003,Helios Solar Systems,Enterprise,VORTEX,"EUR 8,888.89",490.00,EUR,"Dec 17, 2026",2026-12-27,Delivered
+ORD-1004,Cobalt Robotics,Enterprise,VORTEX,"$10,500.00",520.00,USD,2026-12-16,26/12/2026,Delivered
+ORD-1005,Brightleaf Organics,Standard,Vortex Freight,5400.00,295.00,USD,20/12/2026,12-25-2026,Delivered
+ORD-1006,Kestrel Aerospace,Enterprise,ATLAS,"€8,148.15",430.00,EUR,12-19-2026,"Dec 27, 2026",Delivered
+ORD-1007,Ironworks Hardware,Standard,ATL,4200.00,235.00,USD,"Dec 18, 2026",2026-12-26,Delivered
+ORD-1008,Apex Industrial Supply,Enterprise,Crest Logistics,"$6,400.00",360.00,USD,2026-12-17,25/12/2026,Delivered
+ORD-1009,Harborline Foods,Standard,CRS,"EUR 3,333.33",210.00,EUR,16/12/2026,12-27-2026,Delivered
+ORD-1010,Summit Auto Parts,Standard,Meridian Express,"$3,100.00",190.00,USD,12-20-2026,"Dec 26, 2026",Delivered
+ORD-1011,Cobalt Robotics,Enterprise,Vortex Freight,11400.00,550.00,USD,"Dec 21, 2026",2026-12-29,Active
+ORD-1012,Redwood Pharma,Enterprise,Atlas Parcel,"€7,222.22",395.00,EUR,2026-12-21,29/12/2026,Active
+ORD-1013,Riverbend Packaging,Standard,VTX,4900.00,260.00,USD,21/12/2026,12-29-2026,Active
+ORD-1014,Brightleaf Organics,Standard,crest_log,"$3,900.00",215.00,USD,12-21-2026,"Dec 29, 2026",Active
+ORD-1015,Apex Industrial Supply,Enterprise,Atlas Parcel,"EUR 8,518.52",465.00,EUR,"Dec 26, 2026",2027-01-01,Active
+ORD-1016,Northstar Retail Group,Enterprise,VORTEX,"$7,600.00",385.00,USD,2026-12-26,01/01/2027,Active
+ORD-1017,Oakridge Coffee Roasters,Standard,ATLAS,4400.00,245.00,USD,26/12/2026,01-01-2027,Active
+ORD-1018,Harborline Foods,Standard,Crest Logistics,"€3,518.52",220.00,EUR,12-26-2026,"Jan 01, 2027",Active
+ORD-1019,Redwood Pharma,Enterprise,VORTEX,8200.00,420.00,USD,"Dec 16, 2026",2026-12-26,Delivered
+ORD-1020,Kestrel Aerospace,Enterprise,VTX,"$6,900.00",380.00,USD,2026-12-20,25/12/2026,Delivered
+ORD-1021,Pinecrest Furniture,Standard,Atlas Parcel,"EUR 3,240.74",240.00,EUR,19/12/2026,12-27-2026,Delivered
+ORD-1022,Apex Industrial Supply,Enterprise,Crest Logistics,"$7,100.00",390.00,USD,12-18-2026,"Dec 26, 2026",Delivered
+ORD-1023,Brightleaf Organics,Standard,Meridian Express,3300.00,205.00,USD,"Dec 17, 2026",2026-12-25,Delivered
+ORD-1024,Clearview Optics,Standard,VORTEX,"€3,796.30",255.00,EUR,2026-12-16,27/12/2026,Delivered
+ORD-1025,Cobalt Robotics,Enterprise,VTX,9400.00,495.00,USD,20/12/2026,12-26-2026,Delivered
+ORD-1026,Redwood Pharma,Enterprise,MERIDIAN,"$8,500.00",445.00,USD,12-19-2026,"Dec 25, 2026",Delivered
+ORD-1027,Harborline Foods,Standard,atlas,"EUR 4,259.26",270.00,EUR,"Dec 18, 2026",2026-12-27,Delivered
+ORD-1028,Summit Auto Parts,Standard,Crest Logistics,"$3,700.00",230.00,USD,2026-12-17,26/12/2026,Delivered
+ORD-1029,Apex Industrial Supply,Enterprise,VORTEX,10200.00,510.00,USD,22/12/2026,12-28-2026,Cancelled
+ORD-1030,Pinecrest Furniture,Standard,ATLAS,"€3,611.11",240.00,EUR,12-22-2026,"Dec 28, 2026",Cancelled
+ORD-1031,Riverbend Packaging,Standard,Meridian Express,2800.00,175.00,USD,"Dec 22, 2026",2026-12-28,Cancelled
+ORD-1032,Cobalt Robotics,Enterprise,VORTEX,"$6,118.00",329.34,USD,2026-12-18,25/12/2026,Delivered
+ORD-1033,Clearview Optics,Standard,meridian_exp,"EUR 5,097.22",337.94,EUR,17/12/2026,12-27-2026,Delivered
+ORD-1034,Ironworks Hardware,Standard,CREST,"$3,133.00",175.68,USD,12-16-2026,"Dec 26, 2026",Delivered
+ORD-1035,Oakridge Coffee Roasters,Standard,Crest Logistics,5988.00,282.22,USD,"Dec 20, 2026",2026-12-25,Delivered
+ORD-1036,Apex Industrial Supply,Enterprise,VTX,"€10,668.52",607.04,EUR,2026-12-19,27/12/2026,Delivered
+ORD-1037,Summit Auto Parts,Standard,MERIDIAN,3623.00,204.93,USD,18/12/2026,12-26-2026,Delivered
+ORD-1038,Vanguard Textiles,Standard,Meridian Express,"$5,153.00",243.06,USD,12-17-2026,"Dec 25, 2026",Delivered
+ORD-1039,Pinecrest Furniture,Standard,vortex_freight,"EUR 6,587.04",438.37,EUR,"Dec 16, 2026",2026-12-27,Delivered
+ORD-1040,Redwood Pharma,Enterprise,VORTEX,"$8,137.00",507.78,USD,2026-12-20,26/12/2026,Delivered
+ORD-1041,Brightleaf Organics,Standard,MERIDIAN,3175.00,195.72,USD,19/12/2026,12-25-2026,Delivered
+ORD-1042,Clearview Optics,Standard,Meridian Express,"€6,092.59",441.45,EUR,12-18-2026,"Dec 27, 2026",Delivered
+ORD-1043,Ironworks Hardware,Standard,CRS,4600.00,232.60,USD,"Dec 17, 2026",2026-12-26,Delivered
+ORD-1044,Northstar Retail Group,Enterprise,ATLAS,"$8,519.00",463.56,USD,2026-12-16,25/12/2026,Delivered
+ORD-1045,Harborline Foods,Standard,meridian_exp,"EUR 5,096.30",273.44,EUR,20/12/2026,12-27-2026,Delivered
+ORD-1046,Summit Auto Parts,Standard,CRS,"$3,924.00",192.70,USD,12-19-2026,"Dec 26, 2026",Delivered
+ORD-1047,Vanguard Textiles,Standard,VTX,2434.00,121.91,USD,"Dec 18, 2026",2026-12-25,Delivered
+ORD-1048,Kestrel Aerospace,Enterprise,ATLAS,"€9,330.56",493.63,EUR,2026-12-17,27/12/2026,Delivered
+ORD-1049,Riverbend Packaging,Standard,meridian_exp,2674.00,162.43,USD,16/12/2026,12-26-2026,Delivered
+ORD-1050,Brightleaf Organics,Standard,meridian_exp,"$5,763.00",267.89,USD,12-20-2026,"Dec 25, 2026",Delivered
+ORD-1051,Clearview Optics,Standard,CRS,"EUR 6,470.37",369.36,EUR,"Dec 19, 2026",2026-12-27,Delivered
+ORD-1052,Helios Solar Systems,Enterprise,ATLAS,"$9,401.00",515.26,USD,2026-12-18,26/12/2026,Delivered
+ORD-1053,Oakridge Coffee Roasters,Standard,MRD,5769.00,381.93,USD,17/12/2026,12-25-2026,Delivered
+ORD-1054,Harborline Foods,Standard,Crest Logistics,"€6,014.81",358.50,EUR,12-16-2026,"Dec 27, 2026",Delivered
+ORD-1055,Summit Auto Parts,Standard,crest_log,3515.00,235.56,USD,"Dec 20, 2026",2026-12-26,Delivered
+ORD-1056,Meridian MedTech,Enterprise,Atlas Parcel,"$9,930.00",529.46,USD,2026-12-26,01/01/2027,Active
+ORD-1057,Pinecrest Furniture,Standard,Meridian Express,"EUR 3,814.81",264.81,EUR,26/12/2026,01-01-2027,Active
+ORD-1058,Riverbend Packaging,Standard,Crest Logistics,"$3,865.00",251.00,USD,12-26-2026,"Jan 01, 2027",Active
+ORD-1059,Brightleaf Organics,Standard,Crest Logistics,5244.00,338.08,USD,"Dec 26, 2026",2027-01-01,Active
+ORD-1060,Cobalt Robotics,Enterprise,Vortex Freight,"€6,942.59",408.01,EUR,2026-12-26,01/01/2027,Active
+ORD-1061,Ironworks Hardware,Standard,MERIDIAN,6978.00,346.76,USD,26/12/2026,01-01-2027,Active
+ORD-1062,Oakridge Coffee Roasters,Standard,CRS,"$6,417.00",411.62,USD,12-26-2026,"Jan 01, 2027",Active
+ORD-1001,Apex Industrial Supply,Enterprise,VTX,14800.00,640.00,USD,19/12/2026,12-26-2026,Delivered
+ORD-1005,Brightleaf Organics,Standard,Vortex Freight,5400.00,295.00,USD,20/12/2026,12-25-2026,Delivered
+ORD-1019,Redwood Pharma,Enterprise,VORTEX,8200.00,420.00,USD,"Dec 16, 2026",2026-12-26,Delivered
+ORD-1063,Beacon Medical,Enterprise,,"$6,200.00",345.00,USD,2026-12-21,2026-12-28,Active
+ORD-1064,Cascade Tools,Standard,ATLAS,"$3,850.00",215.00,USD,2026-12-20,TBD-Q1,Active
+ORD-1065,Stratos Energy,Enterprise,VTX,-450.00,290.00,USD,2026-12-19,2026-12-27,Active

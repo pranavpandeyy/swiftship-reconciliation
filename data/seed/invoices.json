@@ -1,0 +1,560 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "ORD-1001",
+    "carrier": "Vortex Freight",
+    "invoice_date": "29/12/2026",
+    "amount": "955.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "ORD-1002",
+    "carrier": "VORTEX",
+    "invoice_date": "12-28-2026",
+    "amount": "$820.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "ORD-1003",
+    "carrier": "VTX",
+    "invoice_date": "Dec 29, 2026",
+    "amount": "490.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "ORD-1004",
+    "carrier": "VTX",
+    "invoice_date": "2026-12-30",
+    "amount": "$715.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "ORD-1005",
+    "carrier": "vortex_freight",
+    "invoice_date": "28/12/2026",
+    "amount": "295.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "ORD-1006",
+    "carrier": "atlas",
+    "invoice_date": "12-29-2026",
+    "amount": "$430.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "ORD-1007",
+    "carrier": "ATL",
+    "invoice_date": "Dec 28, 2026",
+    "amount": "235.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "ORD-1008",
+    "carrier": "CRS",
+    "invoice_date": "2026-12-27",
+    "amount": "$360.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier": "CREST",
+    "invoice_date": "30/12/2026",
+    "amount": "210.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "ORD-1010",
+    "carrier": "MRD",
+    "invoice_date": "12-28-2026",
+    "amount": "$190.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "ORD-1011",
+    "carrier": "Vortex Freight",
+    "invoice_date": "Dec 22, 2026",
+    "amount": "550.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "ORD-1012",
+    "carrier": "ATLAS",
+    "invoice_date": "2026-12-22",
+    "amount": "$395.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "ORD-1013",
+    "carrier": "Vortex Freight",
+    "invoice_date": "22/12/2026",
+    "amount": "260.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "ORD-1014",
+    "carrier": "CREST",
+    "invoice_date": "12-22-2026",
+    "amount": "$215.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "ORD-1019",
+    "carrier": "vortex_freight",
+    "invoice_date": "Dec 27, 2026",
+    "amount": "830.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "ORD-1020",
+    "carrier": "VORTEX",
+    "invoice_date": "2026-12-26",
+    "amount": "\u20ac615.74",
+    "currency": "EUR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "ORD-1021",
+    "carrier": "ATL",
+    "invoice_date": "28/12/2026",
+    "amount": "305.51 GBP",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "ORD-1022",
+    "carrier": "CRS",
+    "invoice_date": "12-27-2026",
+    "amount": "\u20b947,083",
+    "currency": "INR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "ORD-1023",
+    "carrier": "meridian_exp",
+    "invoice_date": "Dec 26, 2026",
+    "amount": "297.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "ORD-1024",
+    "carrier": "VTX",
+    "invoice_date": "2026-12-28",
+    "amount": "\u20ac386.57",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "ORD-1025",
+    "carrier": "VTX",
+    "invoice_date": "27/12/2026",
+    "amount": "495.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "ORD-1025",
+    "carrier": "vortex_freight",
+    "invoice_date": "12-28-2026",
+    "amount": "$495.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "ORD-1026",
+    "carrier": "Meridian Express",
+    "invoice_date": "12-26-2026",
+    "amount": "$445.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "ORD-1026",
+    "carrier": "meridian_exp",
+    "invoice_date": "Dec 27, 2026",
+    "amount": "445.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "ORD-1027",
+    "carrier": "Atlas Parcel",
+    "invoice_date": "Dec 28, 2026",
+    "amount": "270.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "ORD-1027",
+    "carrier": "ATLAS",
+    "invoice_date": "2026-12-29",
+    "amount": "$270.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "ORD-1028",
+    "carrier": "CREST",
+    "invoice_date": "2026-12-27",
+    "amount": "$230.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "ORD-1028",
+    "carrier": "CRS",
+    "invoice_date": "28/12/2026",
+    "amount": "230.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "ORD-1029",
+    "carrier": "VTX",
+    "invoice_date": "24/12/2026",
+    "amount": "510.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "ORD-1030",
+    "carrier": "ATL",
+    "invoice_date": "12-28-2026",
+    "amount": "$240.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "ORD-1032",
+    "carrier": "vortex_freight",
+    "invoice_date": "2026-12-26",
+    "amount": "\u20ac306.94",
+    "currency": "EUR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "ORD-1033",
+    "carrier": "meridian_exp",
+    "invoice_date": "28/12/2026",
+    "amount": "EUR 314.90",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "ORD-1034",
+    "carrier": "Crest Logistics",
+    "invoice_date": "12-27-2026",
+    "amount": "\u20ac164.66",
+    "currency": "EUR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "ORD-1035",
+    "carrier": "CREST",
+    "invoice_date": "Dec 26, 2026",
+    "amount": "EUR 263.31",
+    "currency": "EUR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "ORD-1036",
+    "carrier": "VORTEX",
+    "invoice_date": "2026-12-28",
+    "amount": "\u20ac564.06",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "ORD-1037",
+    "carrier": "meridian_exp",
+    "invoice_date": "27/12/2026",
+    "amount": "204.93",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "ORD-1038",
+    "carrier": "meridian_exp",
+    "invoice_date": "12-26-2026",
+    "amount": "$243.06",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "ORD-1039",
+    "carrier": "Vortex Freight",
+    "invoice_date": "Dec 28, 2026",
+    "amount": "EUR 405.90",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "ORD-1040",
+    "carrier": "VORTEX",
+    "invoice_date": "2026-12-27",
+    "amount": "\u00a3399.83",
+    "currency": "GBP",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "ORD-1041",
+    "carrier": "MERIDIAN",
+    "invoice_date": "26/12/2026",
+    "amount": "INR 16,310.00",
+    "currency": "INR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "ORD-1042",
+    "carrier": "MERIDIAN",
+    "invoice_date": "12-28-2026",
+    "amount": "$441.45",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "ORD-1043",
+    "carrier": "crest_log",
+    "invoice_date": "Dec 27, 2026",
+    "amount": "232.60",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "ORD-1044",
+    "carrier": "ATL",
+    "invoice_date": "2026-12-26",
+    "amount": "$463.56",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "ORD-1045",
+    "carrier": "MERIDIAN",
+    "invoice_date": "28/12/2026",
+    "amount": "EUR 253.19",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "ORD-1046",
+    "carrier": "crest_log",
+    "invoice_date": "12-27-2026",
+    "amount": "\u00a3151.73",
+    "currency": "GBP",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "ORD-1047",
+    "carrier": "vortex_freight",
+    "invoice_date": "Dec 26, 2026",
+    "amount": "INR 10,159.17",
+    "currency": "INR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "ORD-1048",
+    "carrier": "Atlas Parcel",
+    "invoice_date": "2026-12-28",
+    "amount": "$493.63",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "ORD-1049",
+    "carrier": "MERIDIAN",
+    "invoice_date": "27/12/2026",
+    "amount": "162.43",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "ORD-1050",
+    "carrier": "MERIDIAN",
+    "invoice_date": "12-26-2026",
+    "amount": "$267.89",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "ORD-1051",
+    "carrier": "crest_log",
+    "invoice_date": "Dec 28, 2026",
+    "amount": "EUR 342.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "ORD-1052",
+    "carrier": "Atlas Parcel",
+    "invoice_date": "2026-12-26",
+    "amount": "\u00a3405.72",
+    "currency": "GBP",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "ORD-1053",
+    "carrier": "Meridian Express",
+    "invoice_date": "25/12/2026",
+    "amount": "INR 31,827.50",
+    "currency": "INR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0053",
+    "order_id": "ORD-1054",
+    "carrier": "crest_log",
+    "invoice_date": "12-28-2026",
+    "amount": "$358.50",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "ORD-1055",
+    "carrier": "Crest Logistics",
+    "invoice_date": "Dec 27, 2026",
+    "amount": "235.56",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0055",
+    "order_id": "ORD-9881",
+    "carrier": "VTX",
+    "invoice_date": "Dec 27, 2026",
+    "amount": "685.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "ORD-9882",
+    "carrier": "ATLAS",
+    "invoice_date": "2026-12-26",
+    "amount": "\u20ac381.94",
+    "currency": "EUR",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "ORD-1001",
+    "carrier": "Vortex Freight",
+    "invoice_date": "29/12/2026",
+    "amount": "955.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "ORD-1006",
+    "carrier": "atlas",
+    "invoice_date": "12-29-2026",
+    "amount": "$430.00",
+    "currency": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "ORD-1011",
+    "carrier": "Vortex Freight",
+    "invoice_date": "Dec 22, 2026",
+    "amount": "550.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-BAD-01",
+    "order_id": "ORD-1019",
+    "carrier": "VORTEX",
+    "invoice_date": "2026-12-27",
+    "amount": "450.00",
+    "currency": "XYZ",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-BAD-02",
+    "order_id": "ORD-1020",
+    "carrier": "VORTEX",
+    "invoice_date": "2026-12-26",
+    "amount": "",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-BAD-03",
+    "order_id": "ORD-1022",
+    "carrier": "CREST",
+    "invoice_date": "invalid-date",
+    "amount": "$390.00",
+    "currency": "USD",
+    "invoice_type": "CarrierCharge"
+  }
+]
