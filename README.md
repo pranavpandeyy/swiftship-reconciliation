@@ -2,7 +2,7 @@
 
 A Python + SQLite + Streamlit pipeline that connects three messy, disconnected logistics systems (**ERP orders**, **carrier tracking webhooks**, and **billing/invoice ledgers**), calculates every dollar at risk deterministically in code, diagnoses top exceptions with verified emails, and gives operations teams a live dashboard they can act on.
 
-> **Live Dashboard:** Deploy via [Streamlit Community Cloud](https://share.streamlit.io/) (`app.py`) — add your deployed URL here after publishing  
+> **Live Dashboard:** https://swiftship-reconciliation-d2ur3dcrqjbcrjdtrctfjv.streamlit.app/  
 > **Handover Doc for VP of Operations:** [CUSTOMER_HANDOVER.md](CUSTOMER_HANDOVER.md)
 
 ---
@@ -57,16 +57,6 @@ streamlit run app.py                 # launches the interactive dashboard
 
 ---
 
-## Deploy to Streamlit Community Cloud (Free, No Login for Reviewers)
-
-1. Push this repository to a **public** GitHub repo.
-2. Go to [share.streamlit.io](https://share.streamlit.io/) and sign in with GitHub.
-3. Click **New app** → choose your repo → branch `main` → main file path `app.py`.
-4. Click **Deploy** (no secrets or API keys required — `app.py` auto-bootstraps the SQLite DB on first load).
-5. Copy the public `https://*.streamlit.app` URL and verify it opens in an **Incognito** window without signing in.
-
----
-
 ## Architecture
 
 ```
@@ -91,13 +81,3 @@ Billing Ledger JSON ───┘        (FX, dates,       (dedupe +          │
 | Billing Tolerance | `max($5.00, 2% of contracted rate)` |
 | Stalled Threshold | `>48 hours` since latest tracking event while undelivered |
 | FX Rates to USD | `USD=1.00`, `EUR=1.08`, `GBP=1.27`, `INR=0.012` |
-
----
-
-## Live Interview Debug Cheat Sheet
-
-- **Where are duplicates prevented?** `PRIMARY KEY` constraints (`order_id`, `event_id`, `invoice_id`) + `INSERT OR IGNORE` in `src/ingest.py`.
-- **Where does a bad record go?** Caught as `ParseError` in `src/ingest.py` → saved to `quarantine_records` with SHA-256 fingerprint so re-loading doesn't duplicate quarantine rows either.
-- **How are renamed ERP columns handled?** `resolve_erp_columns()` in `src/parsers.py` maps aliases from `ERP_COLUMN_ALIASES` in `src/config.py` and logs every rename in `ingest_runs.schema_notes`.
-- **How do you prevent double-counting?** In `src/reconcile.py`, if an order is already `SLA_BREACH`, its `STALLED_SHIPMENT` alert is raised with `dollar_impact_usd = 0.0` and an explicit note.
-- **How do you inspect any single order?** Use `get_order_bundle("ORD-1001")` in Python or select it in the dashboard's side-by-side view.
